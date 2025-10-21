@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en.ES">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Carmona</title>
+    
+<style>
+
+ body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    padding: 0 10px; 
+ }   
+
+.container {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap; /* Para que en pantallas pequeñas se adapte */
+    }
+
+
+    ol {
+      flex: 1 1 300px;
+      padding-left: 20px;
+    }
+    img {
+      flex: 0 0 200px;
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      img {
+        flex: none;
+        width: 100%;
+      }
+    }
+
+[id*="path-"] {
+    visibility: hidden;
+}
+
+.mapa{
+    background-image: url(mapacarmona1024.png);
+    background-repeat: no-repeat;
+    width: 1024;
+    height: 501;
+}
+
+li:hover{
+    background-color: antiquewhite;
+}
+
+.col-2{
+    width: 16.666%;
+     float: left;
+}
+
+.col-3{
+    width: 25%;
+     float: left;
+}
+
+.col-9{
+    width: 75%;
+     float: left;
+}
+
+.col-10{
+    width: 83.3333%;
+     float: left;
+}
+
+</style>
+
+
+</head>
+<body>
+    <h1>Mapa monumental de Carmona</h1>
+        <section>
+                <div class="col-2">
+                    <h2>Lista de monumentos</h2>
+
+                        <ol>
+
+                            
+                            <li onmouseover="document.getElementById('path-turismo').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-turismo').style.visibility='hidden'"
+                            >Oficina de Turismo</li>
+
+                            <li onmouseover="document.getElementById('path-anfiteatro').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-anfiteatro').style.visibility='hidden'"
+                            >Anfiteatro</li>
+
+                            <li onmouseover="document.getElementById('path-necropolis').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-necropolis').style.visibility='hidden'"
+                            >Necropolis</li>
+
+                            <li onmouseover="document.getElementById('path-alcazar').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-alcazar').style.visibility='hidden'"
+                            >Alcazar del Rey Don Pedro</li>
+
+                            <li onmouseover="document.getElementById('path-cubete').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-cubete').style.visibility='hidden'"
+                            >Fortín El Cubete</li>
+
+
+                             <li onmouseover="document.getElementById('path-cordoba').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-cordoba').style.visibility='hidden'"
+                            >Puerta de Córdoba</li>
+
+                            <li onmouseover="document.getElementById('path-sevilla').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-sevilla').style.visibility='hidden'"
+                            >Puerta de Sevilla</li>
+
+                            <li onmouseover="document.getElementById('path-biblioteca').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-biblioteca').style.visibility='hidden'"
+                            >Biblioteca</li>
+
+                            <li onmouseover="document.getElementById('path-teatro').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-teatro').style.visibility='hidden'"
+                            >Teatro Cerezo</li>
+
+
+                            <li onmouseover="document.getElementById('path-mausoleo').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-mausoleo').style.visibility='hidden'"
+                            >Mausoleo Romano</li>
+                          
+
+                            <li onmouseover="document.getElementById('path-museo').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-museo').style.visibility='hidden'"
+                            >Museo de la Ciudad de Carmona</li>
+
+                            <li onmouseover="document.getElementById('path-justicia').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-justicia').style.visibility='hidden'"
+                            >Palacio de Justicia</li>
+
+                            <li onmouseover="document.getElementById('path-felipe').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-felipe').style.visibility='hidden'"
+                            >Iglesia de San Felipe</li>
+
+
+                            <li onmouseover="document.getElementById('path-fco').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-fco').style.visibility='hidden'"
+                            >Iglesia de San Francisco</li>
+
+                            <li onmouseover="document.getElementById('path-maria').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-maria').style.visibility='hidden'"
+                            >Iglesia Prioral de Santa María de la Asunción</li>
+
+
+                             <li onmouseover="document.getElementById('path-santiago').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-santiago').style.visibility='hidden'"
+                            >Iglesia de Santiago</li>
+
+
+                            <li onmouseover="document.getElementById('path-blas').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-blas').style.visibility='hidden'"
+                            >Iglesia de San Blas</li>
+
+
+                            <li onmouseover="document.getElementById('path-ana').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-ana').style.visibility='hidden'"
+                            >Iglesia de Santa Ana</li>
+
+                            <li onmouseover="document.getElementById('path-pedro').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-pedro').style.visibility='hidden'"
+                            >Iglesia de San Pedro</li>
+
+                            <li onmouseover="document.getElementById('path-barto').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-barto').style.visibility='hidden'"
+                            >Iglesia de San Bartolomé</li>
+
+
+
+
+                            <li onmouseover="document.getElementById('path-mateo').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-mateo').style.visibility='hidden'"
+                            >Ermita San Mateo</li>
+
+
+                            <li onmouseover="document.getElementById('path-cruz').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-cruz').style.visibility='hidden'"
+                            >Convento Hermanas de la Cruz</li>
+
+
+                             <li onmouseover="document.getElementById('path-madre').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-madre').style.visibility='hidden'"
+                            >Convento Madre de Dios de Carmona</li>
+
+                            <li onmouseover="document.getElementById('path-concep').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-concep').style.visibility='hidden'"
+                            >Convento de la Concepción</li>
+
+                            <li onmouseover="document.getElementById('path-clara').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-clara').style.visibility='hidden'"
+                            >Convento de Santa Clara</li>
+
+
+                            <li onmouseover="document.getElementById('path-blue').style.visibility='visible'"
+                            onmouseout="document.getElementById('path-blue').style.visibility='hidden'"
+                            >Auditorio Blue Jeans</li>
+
+
+
+
+                        </ol>
+                </div>
+
+                <div class="mapa col-10">
+                
+<svg
+   version="1.1"
+   id="svg1"
+   width="1024"
+   height="501"
+   viewBox="0 0 1024 501"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="g1"
+     style="display:none">
+    
+  </g>
+  <g
+     id="layer1">
+    <circle
+       style="fill:#800000"
+       id="path-anfiteatro"
+       r="11.405565"
+       cy="322.31281"
+       cx="317.24368" />
+    <path
+       style="fill:#800000;stroke:#800000"
+       id="path-necropolis"
+       d="m 310.0624,387.15558 a 14.996205,14.996205 0 0 1 -14.892,14.99584 14.996205,14.996205 0 0 1 -15.09896,-14.78742 14.996205,14.996205 0 0 1 14.68214,-15.20137 14.996205,14.996205 0 0 1 15.30302,14.57615 l -14.99041,0.4168 z" />
+
+    <path
+     style="display:inline;fill:#800000;stroke:#800000"
+     id="path-alcazar"
+     d="m 947.08433,160.10034 a 10.560708,10.560708 0 0 1 -10.48732,10.56045 10.560708,10.560708 0 0 1 -10.63308,-10.41367 10.560708,10.560708 0 0 1 10.33954,-10.70519 10.560708,10.560708 0 0 1 10.77678,10.26489 l -10.55663,0.29352 z" />
+
+    <path
+     style="fill:#800000;stroke:#800000"
+     id="path-cordoba"
+     d="m 925.96291,20.698988 a 8.0261383,8.0261383 0 0 1 -7.97037,8.025944 8.0261383,8.0261383 0 0 1 -8.08114,-7.914396 8.0261383,8.0261383 0 0 1 7.85805,-8.135942 8.0261383,8.0261383 0 0 1 8.19036,7.801319 l -8.02304,0.223075 z" />
+
+  <path
+     style="fill:#800000;stroke:#800000"
+     id="path-biblioteca"
+     d="m 712.21417,251.76729 a 5.9139967,5.9139967 0 0 1 -5.8729,5.91385 5.9139967,5.9139967 0 0 1 -5.95452,-5.83166 5.9139967,5.9139967 0 0 1 5.79014,-5.9949 5.9139967,5.9139967 0 0 1 6.03499,5.74834 l -5.91171,0.16437 z" />
+
+
+<path
+     style="fill:#800000;stroke:#800000"
+     id="path-teatro"
+     d="m 582.95113,269.9317 a 8.0261383,8.0261383 0 0 1 -7.97037,8.02595 8.0261383,8.0261383 0 0 1 -8.08114,-7.9144 8.0261383,8.0261383 0 0 1 7.85805,-8.13594 8.0261383,8.0261383 0 0 1 8.19036,7.80132 l -8.02304,0.22307 z" />
+
+ <circle
+       style="fill:#800000"
+       id="path-sevilla"
+       r="10"
+       cy="250"
+       cx="650" />
+
+
+        <path
+     style="fill:#800000;stroke:#800000"
+     id="path-justicia"
+      d="m 865.97808,159.6779 a 5.9139967,5.9139967 0 0 1 -5.8729,5.91386 5.9139967,5.9139967 0 0 1 -5.95452,-5.83166 5.9139967,5.9139967 0 0 1 5.79014,-5.99491 5.9139967,5.9139967 0 0 1 6.035,5.74834 l -5.91171,0.16437 z" />
+
+      <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-felipe"
+     cx="797.12225"
+     cy="260.63828"
+     r="5.4915681" />
+
+      <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-fco"
+     cx="414.82462"
+     cy="289.78583"
+     r="6.7588534" />
+
+     <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-mateo"
+     cx="905.26392"
+     cy="280.91483"
+     r="7.1812816" />
+
+     <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-maria"
+     cx="794.16528"
+     cy="150.38449"
+     r="7.6037102" />
+
+
+     <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-santiago"
+     cx="867.66779"
+     cy="79.416527"
+     r="8.4485664" />
+
+    <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-blas"
+     cx="688.13574"
+     cy="65.476395"
+     r="7.1812816" />
+
+     <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-ana"
+     cx="597.31366"
+     cy="11.827993"
+     r="6.7588534" />
+
+      <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-cruz"
+     cx="842.74451"
+     cy="225.99916"
+     r="8.0261383" />
+
+     <circle
+     style="fill:#ff8080;stroke:none"
+     id="path-madre"
+     cx="715.17114"
+     cy="188.82547"
+     r="7.1812816" />
+
+     <circle
+     style="fill:#ff8080"
+     id="path-concep"
+     cx="550.00171"
+     cy="312.59698"
+     r="5.9139967" />
+
+     <circle
+     style="fill:#ff8080"
+     id="path-pedro"
+     cx="616.74536"
+     cy="266.12985"
+     r="6.7588534" />
+
+     <circle
+     style="fill:#ff8080"
+     id="path-barto"
+     cx="688.13574"
+     cy="239.51688"
+     r="7.181282" />
+
+     <circle
+     style="fill:#008000"
+     id="path-turismo"
+     cx="661.52277"
+     cy="263.59528"
+     r="5.9139967" />
+
+      <circle
+     style="fill:#ff8080"
+     id="path-clara"
+     cx="830.07172"
+     cy="108.56409"
+     r="8.0261383" />
+
+     <circle
+     style="fill:#0000ff"
+     id="path-blue"
+     cx="494.24115"
+     cy="18.586847"
+     r="7.6037102" />
+     
+     <circle
+     style="fill:#800000"
+     id="path-mausoleo"
+     cx="517.47473"
+     cy="298.65683"
+     r="6.3364253" />
+
+     <circle
+     style="fill:#800000"
+     id="path-cubete"
+     cx="922.3916"
+     cy="138.5977"
+     r="5.9740391" />
+
+     <circle
+     style="fill:#800000"
+     id="path-museo"
+     cx="811.27448"
+     cy="148.15616"
+     r="7.1688466" />
+
+  </g>
+</svg>  
+
+
+
+                </div>
+
+
+        </section>
+
+</body>
+</html>
